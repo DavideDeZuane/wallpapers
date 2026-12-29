@@ -16,8 +16,6 @@
 
 <a href="8.jpg"><img alt="8.jpg" src="8.jpg"></a>
 
-<a href="9.jpg"><img alt="9.jpg" src="9.jpg"></a>
-
 <a href="10.jpg"><img alt="10.jpg" src="10.jpg"></a>
 <a href="11.jpg"><img alt="11.jpg" src="11.jpg"></a>
 <a href="12.jpg"><img alt="12.jpg" src="12.jpg"></a>
