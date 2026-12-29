@@ -1,21 +1,111 @@
 # Manga Panel
 
-<a href="1.jpg"><img alt="1.jpg" src="1.jpg"></a>
-
-<a href="2.jpg"><img alt="2.jpg" src="2.jpg"></a>
-
-<a href="3.jpg"><img alt="3.jpg" src="3.jpg"></a>
-
-<a href="4.jpg"><img alt="4.jpg" src="4.jpg"></a>
-
-<a href="5.jpg"><img alt="5.jpg" src="5.jpg"></a>
-
-<a href="6.jpg"><img alt="6.jpg" src="6.jpg"></a>
-
-<a href="7.jpg"><img alt="7.jpg" src="7.jpg"></a>
-
-<a href="8.jpg"><img alt="8.jpg" src="8.jpg"></a>
-
-<a href="10.jpg"><img alt="10.jpg" src="10.jpg"></a>
-<a href="11.jpg"><img alt="11.jpg" src="11.jpg"></a>
-<a href="12.jpg"><img alt="12.jpg" src="12.jpg"></a>
+<!-- mosaic:start -->
+<p>
+<a href="1.jpg"><img src="../../.previews/berserk/manga/1-7b59cdf374.webp" width="24%" alt="1"></a>
+<a href="2.jpg"><img src="../../.previews/berserk/manga/2-e540dc5a26.webp" width="24%" alt="2"></a>
+<a href="3.jpg"><img src="../../.previews/berserk/manga/3-1ff6f617ad.webp" width="24%" alt="3"></a>
+<a href="4.jpg"><img src="../../.previews/berserk/manga/4-13c06e770e.webp" width="24%" alt="4"></a>
+<a href="5.jpg"><img src="../../.previews/berserk/manga/5-009e32a95a.webp" width="24%" alt="5"></a>
+<a href="6.jpg"><img src="../../.previews/berserk/manga/6-121c1bdefa.webp" width="24%" alt="6"></a>
+<a href="7.jpg"><img src="../../.previews/berserk/manga/7-b45f8de76c.webp" width="24%" alt="7"></a>
+<a href="8.jpg"><img src="../../.previews/berserk/manga/8-be08b59c6c.webp" width="24%" alt="8"></a>
+<a href="9.jpg"><img src="../../.previews/berserk/manga/9-adc6a33ec3.webp" width="24%" alt="9"></a>
+<a href="10.jpg"><img src="../../.previews/berserk/manga/10-d3ca2725df.webp" width="24%" alt="10"></a>
+<a href="11.jpg"><img src="../../.previews/berserk/manga/11-2db47381af.webp" width="24%" alt="11"></a>
+<a href="12.jpg"><img src="../../.previews/berserk/manga/12-4c2f116b4b.webp" width="24%" alt="12"></a>
+<a href="13.jpg"><img src="../../.previews/berserk/manga/13-7fa36bd1eb.webp" width="24%" alt="13"></a>
+<a href="14.jpg"><img src="../../.previews/berserk/manga/14-52447d732b.webp" width="24%" alt="14"></a>
+<a href="15.jpg"><img src="../../.previews/berserk/manga/15-da989a6e18.webp" width="24%" alt="15"></a>
+<a href="16.jpg"><img src="../../.previews/berserk/manga/16-2238e2d9db.webp" width="24%" alt="16"></a>
+<a href="17.jpg"><img src="../../.previews/berserk/manga/17-5683cac254.webp" width="24%" alt="17"></a>
+<a href="18.jpg"><img src="../../.previews/berserk/manga/18-7adda9d90c.webp" width="24%" alt="18"></a>
+<a href="19.jpg"><img src="../../.previews/berserk/manga/19-e6c05e5a6b.webp" width="24%" alt="19"></a>
+<a href="20.jpg"><img src="../../.previews/berserk/manga/20-a6337c53b9.webp" width="24%" alt="20"></a>
+<a href="21.jpg"><img src="../../.previews/berserk/manga/21-d637cd236c.webp" width="24%" alt="21"></a>
+<a href="22.jpg"><img src="../../.previews/berserk/manga/22-770f6c2a60.webp" width="24%" alt="22"></a>
+<a href="23.jpg"><img src="../../.previews/berserk/manga/23-d41300dd31.webp" width="24%" alt="23"></a>
+<a href="24.jpg"><img src="../../.previews/berserk/manga/24-4dd17cabc7.webp" width="24%" alt="24"></a>
+<a href="25.jpg"><img src="../../.previews/berserk/manga/25-31991da196.webp" width="24%" alt="25"></a>
+<a href="26.jpg"><img src="../../.previews/berserk/manga/26-f28518ae61.webp" width="24%" alt="26"></a>
+<a href="27.jpg"><img src="../../.previews/berserk/manga/27-48a9c8d0c3.webp" width="24%" alt="27"></a>
+<a href="28.jpg"><img src="../../.previews/berserk/manga/28-931d593676.webp" width="24%" alt="28"></a>
+<a href="29.jpg"><img src="../../.previews/berserk/manga/29-f7250b0168.webp" width="24%" alt="29"></a>
+<a href="30.jpg"><img src="../../.previews/berserk/manga/30-743193e5db.webp" width="24%" alt="30"></a>
+<a href="31.jpg"><img src="../../.previews/berserk/manga/31-edbedec359.webp" width="24%" alt="31"></a>
+<a href="32.jpg"><img src="../../.previews/berserk/manga/32-26ed6209a0.webp" width="24%" alt="32"></a>
+<a href="33.jpg"><img src="../../.previews/berserk/manga/33-988fb4bd3f.webp" width="24%" alt="33"></a>
+<a href="34.jpg"><img src="../../.previews/berserk/manga/34-1a71c05f6f.webp" width="24%" alt="34"></a>
+<a href="35.jpg"><img src="../../.previews/berserk/manga/35-202aa86cba.webp" width="24%" alt="35"></a>
+<a href="36.jpg"><img src="../../.previews/berserk/manga/36-a4ace34b94.webp" width="24%" alt="36"></a>
+<a href="37.jpg"><img src="../../.previews/berserk/manga/37-3f509c9cd7.webp" width="24%" alt="37"></a>
+<a href="38.jpg"><img src="../../.previews/berserk/manga/38-f349cec964.webp" width="24%" alt="38"></a>
+<a href="39.jpg"><img src="../../.previews/berserk/manga/39-e3e4f4acfd.webp" width="24%" alt="39"></a>
+<a href="40.jpg"><img src="../../.previews/berserk/manga/40-96b3dcbc0a.webp" width="24%" alt="40"></a>
+<a href="41.jpg"><img src="../../.previews/berserk/manga/41-9bbcc17796.webp" width="24%" alt="41"></a>
+<a href="42.jpg"><img src="../../.previews/berserk/manga/42-148d6b510d.webp" width="24%" alt="42"></a>
+<a href="43.jpg"><img src="../../.previews/berserk/manga/43-54d1619daf.webp" width="24%" alt="43"></a>
+<a href="44.jpg"><img src="../../.previews/berserk/manga/44-610bef40f3.webp" width="24%" alt="44"></a>
+<a href="45.jpg"><img src="../../.previews/berserk/manga/45-4317ed90fb.webp" width="24%" alt="45"></a>
+<a href="46.jpg"><img src="../../.previews/berserk/manga/46-19cefa3d11.webp" width="24%" alt="46"></a>
+<a href="47.jpg"><img src="../../.previews/berserk/manga/47-3999fadf64.webp" width="24%" alt="47"></a>
+<a href="48.jpg"><img src="../../.previews/berserk/manga/48-d8fcd1a7d7.webp" width="24%" alt="48"></a>
+<a href="49.jpg"><img src="../../.previews/berserk/manga/49-abb1e2ece9.webp" width="24%" alt="49"></a>
+<a href="50.jpg"><img src="../../.previews/berserk/manga/50-00923335b9.webp" width="24%" alt="50"></a>
+<a href="51.jpg"><img src="../../.previews/berserk/manga/51-85e42fca42.webp" width="24%" alt="51"></a>
+<a href="52.jpg"><img src="../../.previews/berserk/manga/52-741035ec0c.webp" width="24%" alt="52"></a>
+<a href="53.jpg"><img src="../../.previews/berserk/manga/53-aa5d362138.webp" width="24%" alt="53"></a>
+<a href="54.jpg"><img src="../../.previews/berserk/manga/54-5989c95a53.webp" width="24%" alt="54"></a>
+<a href="55.jpg"><img src="../../.previews/berserk/manga/55-7589f13602.webp" width="24%" alt="55"></a>
+<a href="56.jpg"><img src="../../.previews/berserk/manga/56-fcee15b591.webp" width="24%" alt="56"></a>
+<a href="57.jpg"><img src="../../.previews/berserk/manga/57-ced1a7629e.webp" width="24%" alt="57"></a>
+<a href="58.jpg"><img src="../../.previews/berserk/manga/58-b5d38a9785.webp" width="24%" alt="58"></a>
+<a href="59.jpg"><img src="../../.previews/berserk/manga/59-23a4cfb9f8.webp" width="24%" alt="59"></a>
+<a href="60.jpg"><img src="../../.previews/berserk/manga/60-7bac3dc3d1.webp" width="24%" alt="60"></a>
+<a href="61.jpg"><img src="../../.previews/berserk/manga/61-a65ed2a82a.webp" width="24%" alt="61"></a>
+<a href="62.jpg"><img src="../../.previews/berserk/manga/62-6f9838a576.webp" width="24%" alt="62"></a>
+<a href="63.jpg"><img src="../../.previews/berserk/manga/63-47390e3fba.webp" width="24%" alt="63"></a>
+<a href="64.jpg"><img src="../../.previews/berserk/manga/64-7d76f5cabc.webp" width="24%" alt="64"></a>
+<a href="65.jpg"><img src="../../.previews/berserk/manga/65-99836166f4.webp" width="24%" alt="65"></a>
+<a href="66.jpg"><img src="../../.previews/berserk/manga/66-980f21292e.webp" width="24%" alt="66"></a>
+<a href="67.jpg"><img src="../../.previews/berserk/manga/67-be5bb1b738.webp" width="24%" alt="67"></a>
+<a href="68.jpg"><img src="../../.previews/berserk/manga/68-18f8997838.webp" width="24%" alt="68"></a>
+<a href="69.jpg"><img src="../../.previews/berserk/manga/69-f9390a2076.webp" width="24%" alt="69"></a>
+<a href="70.jpg"><img src="../../.previews/berserk/manga/70-b8a78afd93.webp" width="24%" alt="70"></a>
+<a href="71.jpg"><img src="../../.previews/berserk/manga/71-c6d64a968a.webp" width="24%" alt="71"></a>
+<a href="72.jpg"><img src="../../.previews/berserk/manga/72-b68dbd37ff.webp" width="24%" alt="72"></a>
+<a href="73.jpg"><img src="../../.previews/berserk/manga/73-18a8f7468c.webp" width="24%" alt="73"></a>
+<a href="74.jpg"><img src="../../.previews/berserk/manga/74-e61f1320a5.webp" width="24%" alt="74"></a>
+<a href="75.jpg"><img src="../../.previews/berserk/manga/75-ac08fae8b5.webp" width="24%" alt="75"></a>
+<a href="76.jpg"><img src="../../.previews/berserk/manga/76-002693a373.webp" width="24%" alt="76"></a>
+<a href="77.jpg"><img src="../../.previews/berserk/manga/77-6a9b8cb48d.webp" width="24%" alt="77"></a>
+<a href="78.jpg"><img src="../../.previews/berserk/manga/78-68ea707ba2.webp" width="24%" alt="78"></a>
+<a href="79.jpg"><img src="../../.previews/berserk/manga/79-d441f48968.webp" width="24%" alt="79"></a>
+<a href="80.jpg"><img src="../../.previews/berserk/manga/80-dc570e3be6.webp" width="24%" alt="80"></a>
+<a href="81.jpg"><img src="../../.previews/berserk/manga/81-df917adb1e.webp" width="24%" alt="81"></a>
+<a href="82.jpg"><img src="../../.previews/berserk/manga/82-6a6bf17242.webp" width="24%" alt="82"></a>
+<a href="83.jpg"><img src="../../.previews/berserk/manga/83-aeb560be13.webp" width="24%" alt="83"></a>
+<a href="84.jpg"><img src="../../.previews/berserk/manga/84-cbc383339b.webp" width="24%" alt="84"></a>
+<a href="85.jpg"><img src="../../.previews/berserk/manga/85-14432bff6d.webp" width="24%" alt="85"></a>
+<a href="86.jpg"><img src="../../.previews/berserk/manga/86-edd7a393d8.webp" width="24%" alt="86"></a>
+<a href="87.jpg"><img src="../../.previews/berserk/manga/87-5ed143b334.webp" width="24%" alt="87"></a>
+<a href="88.jpg"><img src="../../.previews/berserk/manga/88-841fcf52e4.webp" width="24%" alt="88"></a>
+<a href="89.jpg"><img src="../../.previews/berserk/manga/89-118638694e.webp" width="24%" alt="89"></a>
+<a href="90.jpg"><img src="../../.previews/berserk/manga/90-cb945c6097.webp" width="24%" alt="90"></a>
+<a href="91.jpg"><img src="../../.previews/berserk/manga/91-13c775322a.webp" width="24%" alt="91"></a>
+<a href="92.jpg"><img src="../../.previews/berserk/manga/92-36ca6c59c7.webp" width="24%" alt="92"></a>
+<a href="93.jpg"><img src="../../.previews/berserk/manga/93-9c028297d9.webp" width="24%" alt="93"></a>
+<a href="94.jpg"><img src="../../.previews/berserk/manga/94-8efca20a5d.webp" width="24%" alt="94"></a>
+<a href="95.jpg"><img src="../../.previews/berserk/manga/95-3a0921686e.webp" width="24%" alt="95"></a>
+<a href="96.jpg"><img src="../../.previews/berserk/manga/96-4a47a6be0a.webp" width="24%" alt="96"></a>
+<a href="97.jpg"><img src="../../.previews/berserk/manga/97-35879230f2.webp" width="24%" alt="97"></a>
+<a href="98.jpg"><img src="../../.previews/berserk/manga/98-5ab6d73a7e.webp" width="24%" alt="98"></a>
+<a href="99.jpg"><img src="../../.previews/berserk/manga/99-9c89898792.webp" width="24%" alt="99"></a>
+<a href="100.jpg"><img src="../../.previews/berserk/manga/100-c11148d212.webp" width="24%" alt="100"></a>
+<a href="101.jpg"><img src="../../.previews/berserk/manga/101-489e7c4eda.webp" width="24%" alt="101"></a>
+<a href="102.jpg"><img src="../../.previews/berserk/manga/102-bb48feff62.webp" width="24%" alt="102"></a>
+<a href="103.jpg"><img src="../../.previews/berserk/manga/103-d7312223c1.webp" width="24%" alt="103"></a>
+<a href="104.jpg"><img src="../../.previews/berserk/manga/104-a624e9219a.webp" width="24%" alt="104"></a>
+<a href="105.png"><img src="../../.previews/berserk/manga/105-b2cc9b2a00.webp" width="24%" alt="105"></a>
+</p>
+<!-- mosaic:end -->
