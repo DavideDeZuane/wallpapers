@@ -10,7 +10,7 @@
 
 <a href="5.jpg"><img alt="5.jpg" src="5.jpg"></a>
 
-<a href="6.png"><img alt="6.png" src="6.png"></a>
+<a href="6.jpg"><img alt="6.jpg" src="6.jpg"></a>
 
 <a href="7.jpg"><img alt="7.jpg" src="7.jpg"></a>
 
@@ -19,3 +19,5 @@
 <a href="9.jpg"><img alt="9.jpg" src="9.jpg"></a>
 
 <a href="10.jpg"><img alt="10.jpg" src="10.jpg"></a>
+<a href="11.jpg"><img alt="11.jpg" src="11.jpg"></a>
+<a href="12.jpg"><img alt="12.jpg" src="12.jpg"></a>
