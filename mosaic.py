@@ -22,6 +22,7 @@ from urllib.parse import quote
 from PIL import Image, ImageOps
 
 # --- Impostazioni -----------------------------------------------------------
+SPACING = 5            # spazio tra gli sfondi, in % della larghezza (0 = attaccati)
 TILES_PER_ROW = 3      # collezioni per riga nel README principale
 COLS = 4               # sfondi per riga nelle cartelle
 COLS_PORTRAIT = 6      # come sopra, per le cartelle di sfondi verticali
@@ -39,7 +40,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / ".previews"
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 START, END = "<!-- mosaic:start -->", "<!-- mosaic:end -->"
-TILE, GAP = (640, 360), 6
+TILE, GAP = (640, 360), 14
 used = set()
 
 
@@ -87,6 +88,13 @@ def load(path, size):
 
 
 def save(im, out):
+    # GitHub ignora il CSS nei README: lo spazio è un bordo trasparente
+    # dentro la miniatura, uguale su tutti i lati.
+    pad = round(im.width * SPACING / 200)
+    if pad:
+        framed = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad))
+        framed.paste(im, (pad, pad))
+        im = framed
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, "WEBP", quality=78, method=6)
 
@@ -94,7 +102,7 @@ def save(im, out):
 def thumb(path, size):
     # L'hash nel nome rigenera la miniatura solo se lo sfondo cambia.
     out = (OUT / path.parent.relative_to(ROOT)
-           / f"{path.stem}-{digest(path.read_bytes(), size)}.webp")
+           / f"{path.stem}-{digest(path.read_bytes(), size, SPACING)}.webp")
     used.add(out)
     if not out.exists():
         save(load(path, size), out)
@@ -123,7 +131,7 @@ def cover(d):
     first = first[:4]
     if not first:  # sfondi solo a livelli più profondi
         return cover(subdirs(d)[0])
-    key = digest(*(p.read_bytes() for p in first), TILE, GAP)
+    key = digest(*(p.read_bytes() for p in first), TILE, GAP, SPACING)
     rel = "-".join(d.relative_to(ROOT).parts)
     out = OUT / "_covers" / f"{rel}-{key}.webp"
     used.add(out)
@@ -152,7 +160,7 @@ def tiles(dirs, base):
             cells.append(
                 f'<td align="center" width="{100 // TILES_PER_ROW}%">'
                 f'<a href="{link}"><img src="{url(cover(d), base)}" alt="{name}"{fixed}>'
-                f'<br><b>{name}</b></a> <sub>{count(d)}</sub></td>')
+                f'<br><b>{name}</b></a></td>')
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
     return "<table>\n" + "\n".join(rows) + "\n</table>"
 
