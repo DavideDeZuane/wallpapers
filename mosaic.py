@@ -7,7 +7,8 @@ Uso (dalla radice della repo):
     python3 mosaic.py berserk/manga    # solo questa cartella (e sottocartelle)
 
 - README principale: una tessera-mosaico per collezione, 3 per riga
-- README di ogni cartella: griglia di miniature, ognuna linka all'originale
+- README di ogni cartella: sfondi a dimensione intera, uno sotto l'altro
+- Cartelle in GRID: griglia di miniature, ognuna linka all'originale
 
 Riscrive solo la parte tra i marker <!-- mosaic:start/end -->: il resto
 dei README lo puoi modificare a mano.
@@ -22,6 +23,10 @@ from urllib.parse import quote
 from PIL import Image, ImageOps
 
 # --- Impostazioni -----------------------------------------------------------
+GRID = {               # cartelle (e sottocartelle) da mostrare a griglia
+    "berserk/manga",
+    "mobile",
+}
 SPACING = 5            # spazio tra gli sfondi, in % della larghezza (0 = attaccati)
 TILES_PER_ROW = 3      # collezioni per riga nel README principale
 COLS = 4               # sfondi per riga nelle cartelle
@@ -190,6 +195,17 @@ def grid(imgs, base):
     return "\n\n".join(out)
 
 
+def full(imgs):
+    return "\n\n".join(
+        f'<a href="{quote(p.name)}"><img alt="{html.escape(p.name)}" '
+        f'src="{quote(p.name)}"></a>' for p in imgs)
+
+
+def is_grid(d):
+    rel = d.relative_to(ROOT)
+    return any(rel.is_relative_to(g) for g in GRID)
+
+
 def write(d, body):
     f = d / "README.md"
     text = f.read_text(encoding="utf-8") if f.exists() else f"# {title(d)}\n"
@@ -211,7 +227,7 @@ def build(d):
     if subs:
         parts.append(tiles(subs, d))
     if imgs:
-        parts.append(grid(imgs, d))
+        parts.append(grid(imgs, d) if is_grid(d) else full(imgs))
     write(d, "\n\n".join(parts))
     print(f"{d.relative_to(ROOT)}: {count(d)}")
     for s in subs:

@@ -1,9 +1,9 @@
 # Jujutsu Kaisen
 
 <!-- mosaic:start -->
-<p>
-<a href="1.png"><img src="../.previews/jujutsu/1-cb0d4c43c2.webp" width="24%" alt="1"></a>
-<a href="2.png"><img src="../.previews/jujutsu/2-18d5e61db1.webp" width="24%" alt="2"></a>
-<a href="3.jpg"><img src="../.previews/jujutsu/3-57204afabf.webp" width="24%" alt="3"></a>
-</p>
+<a href="1.png"><img alt="1.png" src="1.png"></a>
+
+<a href="2.png"><img alt="2.png" src="2.png"></a>
+
+<a href="3.jpg"><img alt="3.jpg" src="3.jpg"></a>
 <!-- mosaic:end -->

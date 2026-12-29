@@ -1,10 +1,11 @@
 # Naruto
 
 <!-- mosaic:start -->
-<p>
-<a href="1.jpg"><img src="../.previews/naruto/1-95d7747e49.webp" width="24%" alt="1"></a>
-<a href="2.jpg"><img src="../.previews/naruto/2-09870ec85b.webp" width="24%" alt="2"></a>
-<a href="3.jpg"><img src="../.previews/naruto/3-7fae642ccb.webp" width="24%" alt="3"></a>
-<a href="4.png"><img src="../.previews/naruto/4-8f86d6a68a.webp" width="24%" alt="4"></a>
-</p>
+<a href="1.jpg"><img alt="1.jpg" src="1.jpg"></a>
+
+<a href="2.jpg"><img alt="2.jpg" src="2.jpg"></a>
+
+<a href="3.jpg"><img alt="3.jpg" src="3.jpg"></a>
+
+<a href="4.png"><img alt="4.png" src="4.png"></a>
 <!-- mosaic:end -->

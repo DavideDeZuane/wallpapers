@@ -1,7 +1,5 @@
 # Lord of the Rings
 
 <!-- mosaic:start -->
-<p>
-<a href="1.jpg"><img src="../.previews/lotr/1-600744c84e.webp" width="24%" alt="1"></a>
-</p>
+<a href="1.jpg"><img alt="1.jpg" src="1.jpg"></a>
 <!-- mosaic:end -->
