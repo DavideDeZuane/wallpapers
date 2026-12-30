@@ -8,4 +8,6 @@
 <a href="3.jpg"><img alt="3.jpg" src="3.jpg"></a>
 
 <a href="4.jpg"><img alt="4.jpg" src="4.jpg"></a>
+
+<a href="5.png"><img alt="5.png" src="5.png"></a>
 <!-- mosaic:end -->
