@@ -11,3 +11,6 @@
 
 <a href="5.png"><img alt="5.png" src="5.png"></a>
 <!-- mosaic:end -->
+
+
+<a href="6.jpg"><img alt="6.jpg" src="6.jpg"></a>
